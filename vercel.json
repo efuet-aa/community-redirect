@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://world-like-home.community/:path*",
+      "permanent": true
+    }
+  ]
+}
